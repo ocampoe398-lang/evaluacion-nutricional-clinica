@@ -1,0 +1,12 @@
+# Configuración local con credenciales reales (usar config.example.php como plantilla)
+config.php
+.env
+
+# Archivos temporales y sistema operativo
+.dist/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
